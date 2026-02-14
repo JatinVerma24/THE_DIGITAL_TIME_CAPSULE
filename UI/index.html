@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Time Capsule</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Digital Time Capsule</h1>
+
+    <h2>Create Capsule</h2>
+    <textarea id="message" placeholder="Your Message" rows="4"></textarea>
+    <input type="datetime-local" id="openAt">
+    <button onclick="createCapsule()">Create</button>
+
+    <h2>Open Capsule</h2>
+    <input type="number" id="capsuleId" placeholder="Capsule ID">
+    <button onclick="openCapsule()">Open</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
